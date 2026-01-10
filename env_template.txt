@@ -1,0 +1,23 @@
+# MetaTrader5 Configuration
+MT5_LOGIN=your_mt5_login
+MT5_PASSWORD=your_mt5_password
+MT5_SERVER=your_mt5_server
+
+# OANDA Configuration (Alternative)
+OANDA_ACCOUNT_ID=your_oanda_account_id
+OANDA_API_KEY=your_oanda_api_key
+OANDA_ENVIRONMENT=practice
+
+# Trading Configuration
+ACCOUNT_BALANCE=10000
+RISK_PER_TRADE=0.02
+MAX_POSITIONS=3
+DEFAULT_LOT_SIZE=0.01
+
+# Telegram Notifications (Optional)
+TELEGRAM_BOT_TOKEN=your_telegram_bot_token
+TELEGRAM_CHAT_ID=your_telegram_chat_id
+
+# Trading Pairs
+TRADING_PAIRS=EURUSD,GBPUSD,USDJPY,AUDUSD
+
